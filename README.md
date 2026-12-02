@@ -94,6 +94,5 @@
 <br/>
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=R4kashy&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&icon_color=3fb950&text_color=c9d1d9" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=R4kashy&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=3fb950&text_color=c9d1d9" />
+  <img src="https://streak-stats.demolab.com?user=R4kashy&theme=github-dark-blue&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950&sideNums=e6edf3&currStreakNum=ffffff&sideLabels=8b949e&dates=8b949e" alt="GitHub Streak" />
 </div>
