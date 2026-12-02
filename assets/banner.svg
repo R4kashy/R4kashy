@@ -1,0 +1,55 @@
+<svg width="900" height="230" viewBox="0 0 900 230" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="900" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d1117" />
+      <stop offset="65%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0f291e" />
+    </linearGradient>
+    <radialGradient id="glow" cx="780" cy="115" r="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2ea043" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentText" x1="50" y1="70" x2="320" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3fb950" />
+      <stop offset="100%" stop-color="#58a6ff" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="900" height="230" rx="16" fill="url(#bgGrad)" stroke="#30363d" stroke-width="1.5" />
+  <rect width="900" height="230" rx="16" fill="url(#glow)" />
+
+  
+  <text x="48" y="46" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.5">
+    MULTIPLAYER ARCHITECT  •  GAME ENGINE TOOLING  •  @RAKASHY
+  </text>
+
+  
+  <text x="46" y="102" fill="url(#accentText)" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="48" font-weight="800" letter-spacing="-1">
+    Rakashy
+  </text>
+
+  
+  <text x="48" y="138" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Helvetica, Arial, sans-serif" font-size="16" font-weight="500">
+    Building <tspan font-weight="700" fill="#ffffff">next-gen multiplayer ecosystems</tspan>, RAGE tools &amp; NUI interfaces.
+  </text>
+
+  
+  <circle cx="53" cy="182" r="4.5" fill="#3fb950" />
+  <text x="66" y="186" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.5">
+    ACTIVE PROJECTS  •  ALT:IV  •  RAGE PIPELINE  •  FUSION GROUP
+  </text>
+
+  
+  <g transform="translate(740, 115)">
+    <circle cx="0" cy="0" r="54" fill="#161b22" stroke="#30363d" stroke-width="1.5" />
+    <circle cx="0" cy="0" r="44" fill="#0d1117" stroke="#3fb950" stroke-width="1.5" stroke-opacity="0.6" />
+    
+    <path d="M-16 -20 H4 C14 -20 20 -14 20 -6 C20 1 15 6 7 7 L22 22 H10 L-3 8 H-7 V22 H-16 V-20 Z M-7 -12 V0 H3 C8 0 11 -2 11 -6 C11 -10 8 -12 3 -12 H-7 Z" fill="#3fb950" />
+  </g>
+
+  
+  <text x="852" y="206" text-anchor="end" fill="#484f58" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">
+    rakashy.dev
+  </text>
+</svg>
